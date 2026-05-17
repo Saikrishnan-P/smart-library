@@ -1,0 +1,15 @@
+{
+  "name": "LibraryAI - Smart Library System",
+  "short_name": "LibraryAI",
+  "description": "AI-powered smart library management system",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F6E56",
+  "theme_color": "#0F6E56",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "en-IN"
+}
